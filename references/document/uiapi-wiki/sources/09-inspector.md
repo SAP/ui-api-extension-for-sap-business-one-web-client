@@ -12,7 +12,6 @@ Documents the existence of the Web Client Inspector — a browser extension for 
 - **Web Client Inspector** is a browser extension (not part of the SDK itself)
 - **Purpose**: locate individual UI controls and display control information in browser dev mode
 - **Supported browsers**: Chrome and Edge — not Firefox
-- **Installation/usage**: documented at `https://github.wdf.sap.corp/mcqueen/webclient-inspector` (SAP internal GitHub)
 - **Shows**: control GUIDs and property values — does **not** show binding paths or model data
 - The inspector accelerates extension development by exposing control GUIDs and properties without needing to read layout JSON files
 
