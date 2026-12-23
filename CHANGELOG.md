@@ -1,6 +1,11 @@
 # Changelog
 All notable changes to this project are documented in this file.
 
+## [1.0.3] - 2026-12-10
+### Changed
+- Security: upgrade dependencies (e.g. minimatch) to address vulnerabilities
+- Documentation: update knowledge base document
+
 ## [1.0.2] - 2026-11-11
 ### Changed
 - Security: override dependencies (e.g. decode-uri-component) to address vulnerabilities
