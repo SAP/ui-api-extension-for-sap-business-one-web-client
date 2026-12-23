@@ -1,7 +1,7 @@
 # Changelog
 All notable changes to this project are documented in this file.
 
-## [1.0.3] - 2026-12-10
+## [1.0.3] - 2026-12-23
 ### Changed
 - Security: upgrade dependencies (e.g. minimatch) to address vulnerabilities
 - Documentation: update knowledge base document
